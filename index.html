@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>⚡ Grade 11 Advanced Math - Lesson 2: Logarithmic Functions (T1-2.2-exam)</title>
+    <title>🧮 Logarithmic Functions Exam</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght=400;600;700;900&family=Inter:wght=400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
     <style>
         body { font-family: 'Cairo', sans-serif; }
         body.en-mode { font-family: 'Inter', sans-serif; }
@@ -47,7 +47,7 @@
             animation: pulse 2s infinite;
         }
     </style>
-<script src="/_aistudio-iframe.js"></script></head>
+</head>
 <body class="bg-gray-50 text-gray-800 p-4 md:p-8 min-h-screen">
 
     <div class="lang-switch no-print">
@@ -66,14 +66,14 @@
     <div class="max-w-4xl mx-auto mb-6 flex flex-wrap gap-3 justify-center no-print">
         <button onclick="toggleAnswers()" class="bg-teal-600 hover:bg-teal-700 text-white px-5 py-2 rounded-lg font-medium transition shadow cursor-pointer" data-ar="👁️ إظهار / إخفاء الإجابات" data-en="👁️ Show / Hide Answers">👁️ إظهار / إخفاء الإجابات</button>
         <button onclick="window.print()" class="bg-gray-800 hover:bg-gray-900 text-white px-5 py-2 rounded-lg font-medium transition shadow cursor-pointer" data-ar="🖨️ طباعة / PDF" data-en="🖨️ Print / PDF">🖨️ طباعة / PDF</button>
-        <button onclick="reshuffleExam()" class="bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 text-white px-5 py-2 rounded-lg font-medium transition shadow cursor-pointer" data-ar="🔀 إعادة خلط الأسئلة" data-en="🔀 Reshuffle Questions">🔀 إعادة خلط الأسئلة</button>
+        <button onclick="reshuffleExam()" class="bg-gradient-to-r from-teal-600 to-cyan-600 hover:from-teal-700 hover:to-cyan-700 text-white px-5 py-2 rounded-lg font-medium transition shadow cursor-pointer" data-ar="🔀 إعادة خلط الأسئلة" data-en="🔀 Reshuffle Questions">🔀 إعادة خلط الأسئلة</button>
     </div>
 
     <header class="max-w-4xl mx-auto bg-white p-6 rounded-xl shadow-md mb-8 border-r-4 border-teal-600">
         <div class="text-center">
-            <h1 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2" data-ar="⚡ رياضيات الصف الحادي عشر متقدم" data-en="⚡ Grade 11 Advanced Mathematics">⚡ رياضيات الصف الحادي عشر متقدم</h1>
-            <h2 class="text-lg text-teal-600 font-semibold" data-ar="الدرس الثاني: الدوال اللوغاريتمية (الفصل الدراسي الأول)" data-en="Lesson 2: Logarithmic Functions (Term 1)">الدرس الثاني: الدوال اللوغاريتمية (الفصل الدراسي الأول)</h2>
-            <p class="text-sm text-gray-600 mt-2" data-ar="التحويل بين الصيغ الأسية واللوغاريتمية، تمثيل دوال اللوغاريتم بيانياً وتحديد مجالها ومداها وخصائصها العكسية." data-en="Converting between exponential and logarithmic forms, graphing logarithmic functions, identifying domain, range, and inverse properties.">التحويل بين الصيغ الأسية واللوغاريتمية، تمثيل دوال اللوغاريتم بيانياً وتحديد مجالها ومداها وخصائصها العكسية.</p>
+            <h1 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2" data-ar="🧮 امتحان الدوال اللوغاريتمية" data-en="🧮 Logarithmic Functions Exam">🧮 امتحان الدوال اللوغاريتمية</h1>
+            <h2 class="text-lg text-teal-600 font-semibold" data-ar="Logarithmic Functions" data-en="Logarithmic Functions">Logarithmic Functions</h2>
+            <p class="text-sm text-gray-600 mt-2" data-ar="أسئلة تغطي: العلاقة بين اللوغاريتمات والأسس، الخصائص الأساسية للوغاريتمات، اللوغاريتمات العادية والطبيعية، التمثيل البياني وتحويلاته، والتطبيقات الحياتية" data-en="Covers: The Log-Exponential Relationship, Basic Properties of Logarithms, Common & Natural Logarithms, Graphing & Transformations, and Real-Life Applications">أسئلة تغطي: العلاقة بين اللوغاريتمات والأسس، الخصائص الأساسية للوغاريتمات، اللوغاريتمات العادية والطبيعية، التمثيل البياني وتحويلاته، والتطبيقات الحياتية</p>
             <p class="text-xs text-orange-600 mt-2 font-semibold" data-ar="⚠️ ملاحظة: يتم خلط ترتيب الأسئلة والخيارات تلقائياً مع كل تحديث للصفحة" data-en="⚠️ Note: Questions and options are randomly shuffled on every page refresh">⚠️ ملاحظة: يتم خلط ترتيب الأسئلة والخيارات تلقائياً مع كل تحديث للصفحة</p>
         </div>
         <div class="mt-4 flex flex-wrap justify-center gap-4 text-sm text-gray-600">
@@ -107,23 +107,23 @@
             <h3 class="font-bold text-lg mb-4 text-gray-800" data-ar="📈 تفصيل الأداء حسب القسم:" data-en="📈 Performance Breakdown:">📈 تفصيل الأداء حسب القسم:</h3>
             <div class="space-y-3">
                 <div class="flex justify-between items-center">
-                    <span class="text-gray-700" data-ar="الجزء الأول: المفاهيم والقواعد الأساسية والتعريفات" data-en="Part 1: Basic Concepts, Rules, and Definitions">الجزء الأول: المفاهيم والقواعد الأساسية والتعريفات</span>
+                    <span class="text-gray-700" data-ar="العلاقة بين اللوغاريتمات والأسس" data-en="The Log-Exponential Relationship">العلاقة بين اللوغاريتمات والأسس</span>
                     <span id="sec1-score" class="font-bold text-teal-600">0/4</span>
                 </div>
                 <div class="flex justify-between items-center">
-                    <span class="text-gray-700" data-ar="الجزء الثاني: العمليات الحسابية والحلول العددية الدقيقة" data-en="Part 2: Calculations and Exact Numerical Solutions">الجزء الثاني: العمليات الحسابية والحلول العددية الدقيقة</span>
+                    <span class="text-gray-700" data-ar="الخصائص الأساسية للوغاريتمات" data-en="Basic Properties of Logarithms">الخصائص الأساسية للوغاريتمات</span>
                     <span id="sec2-score" class="font-bold text-teal-600">0/4</span>
                 </div>
                 <div class="flex justify-between items-center">
-                    <span class="text-gray-700" data-ar="الجزء الثالث: المهارات المتقدمة والتطبيقات والمسائل" data-en="Part 3: Advanced Skills, Applications, and Problems">الجزء الثالث: المهارات المتقدمة والتطبيقات والمسائل</span>
+                    <span class="text-gray-700" data-ar="اللوغاريتمات العادية والطبيعية" data-en="Common & Natural Logarithms">اللوغاريتمات العادية والطبيعية</span>
                     <span id="sec3-score" class="font-bold text-teal-600">0/4</span>
                 </div>
                 <div class="flex justify-between items-center">
-                    <span class="text-gray-700" data-ar="الجزء الرابع: النمذجة الرياضية والتمثيل البياني والمسائل العملية" data-en="Part 4: Mathematical Modeling, Graphing, and Practical Problems">الجزء الرابع: النمذجة الرياضية والتمثيل البياني والمسائل العملية</span>
+                    <span class="text-gray-700" data-ar="التمثيل البياني للدوال اللوغاريتمية وتحويلاتها" data-en="Graphing Logarithmic Functions & Transformations">التمثيل البياني للدوال اللوغاريتمية وتحويلاتها</span>
                     <span id="sec4-score" class="font-bold text-teal-600">0/4</span>
                 </div>
                 <div class="flex justify-between items-center">
-                    <span class="text-gray-700" data-ar="الجزء الخامس: مهارات التفكير العليا والتحليل والربط المنطقي" data-en="Part 5: Higher-Order Thinking, Analysis, and Logical Connections">الجزء الخامس: مهارات التفكير العليا والتحليل والربط المنطقي</span>
+                    <span class="text-gray-700" data-ar="التطبيقات الحياتية" data-en="Real-Life Applications">التطبيقات الحياتية</span>
                     <span id="sec5-score" class="font-bold text-teal-600">0/4</span>
                 </div>
             </div>
@@ -138,10 +138,11 @@
     </div>
 
     <footer class="max-w-4xl mx-auto mt-10 mb-8 text-center text-gray-500 text-sm no-print">
-        © <span data-ar="رياضيات الصف 11 متقدم | الدرس الثاني: الدوال اللوغاريتمية" data-en="Grade 11 Advanced Math | Lesson 2: Logarithmic Functions">رياضيات الصف 11 متقدم | الدرس الثاني: الدوال اللوغاريتمية</span> | Platform 4U Education
+        © <span data-ar="Logarithmic Functions" data-en="Logarithmic Functions">Logarithmic Functions</span> | Mr. Mohammed Hesham
     </footer>
 
 <script>
+// ==================== EmailJS Settings ====================
 const PUBLIC_KEY = "Rb3Lq8tXaFmc5YHUH";
 const SERVICE_ID = "service_w15m64i";
 const TEMPLATE_ID = "template_5b0u2tq";
@@ -150,629 +151,254 @@ const TARGET_EMAIL = "mohammedhesham872@gmail.com";
 emailjs.init(PUBLIC_KEY);
 
 const originalExamData = {
-    "sections": [
+    sections: [
         {
-            "id": "sec1",
-            "title": {
-                "ar": "🔹 الجزء الأول: المفاهيم والقواعد الأساسية والتعريفات",
-                "en": "🔹 Part 1: Basic Concepts, Rules, and Definitions"
-            },
-            "questions": [
+            id: 'sec1',
+            title: { ar: '🔹 الجزء الأول: العلاقة بين اللوغاريتمات والأسس', en: '🔹 Part 1: The Log-Exponential Relationship' },
+            questions: [
                 {
-                    "q": {
-                        "ar": "سؤال تفاعلي 1: بالاعتماد على قواعد وقوانين التحويل بين الصيغ الأسية واللوغاريتمية، أوجد القيمة الدقيقة للمتغير أو المعامل المجهول؟",
-                        "en": "Interactive Question 1: Relying on the rules and laws of التحويل بين الصيغ الأسية واللوغاريتمية, find the exact value of the variable or unknown coefficient?"
-                    },
-                    "options": [
-                        {
-                            "ar": "الخيار أ) القيمة الصحيحة المحسوبة بدقة وفق الخصائص الأسية واللوغاريتمية 1",
-                            "en": "Option A) The correct value computed precisely according to exponential and logarithmic properties 1"
-                        },
-                        {
-                            "ar": "الخيار ب) قيمة ناتجة عن عكس الأساس أو إشارة الأس 1",
-                            "en": "Option B) Value resulting from reversing the base or exponent sign 1"
-                        },
-                        {
-                            "ar": "الخيار ج) حل دخيل مستبعد لا يقع في مجال دالة التعريف 1",
-                            "en": "Option C) Extraneous excluded solution that does not lie in the function's domain 1"
-                        },
-                        {
-                            "ar": "الخيار د) قيمة سالبة مرفوضة للوغاريتم 1",
-                            "en": "Option D) Rejected negative value for logarithm 1"
-                        }
+                    q: { ar: 'كيف تُعرَّف الدالة اللوغاريتمية log_b x كمعكوس للدالة الأسية f(x)=b^x؟', en: 'How is the logarithmic function log_b x defined as the inverse of f(x)=b^x?' },
+                    options: [
+                        { ar: 'log_b x = y فقط في حالة أن b^y = x، حيث b>0 وb≠1 وx>0', en: 'log_b x = y only when b^y = x, where b>0, b≠1, and x>0' },
+                        { ar: 'log_b x = x^b دائماً', en: 'log_b x = x^b, always' },
+                        { ar: 'b^x = log_b y دائماً', en: 'b^x = log_b y, always' },
+                        { ar: 'لا توجد علاقة بين الشكلين اللوغاريتمي والأسي', en: 'There is no relationship between the logarithmic and exponential forms' }
                     ],
-                    "correct": 0,
-                    "answer": {
-                        "ar": "الحل النموذجي يعتمد على تطبيق قوانين الأساس والأسس لـ التحويل بين الصيغ الأسية واللوغاريتمية واستعمال العلاقات العكسية المتبادلة بين الدالتين بشكل صحيح.",
-                        "en": "Model solution relies on applying the base and exponent rules of التحويل بين الصيغ الأسية واللوغاريتمية and correctly using the mutual inverse relationships between the two functions."
-                    }
+                    correct: 0,
+                    answer: { ar: 'الربط الأساسي بين الشكلين هو: إذا كان b>0 وb≠1 وx>0، فإن log_b x = y فقط في حالة أن b^y = x', en: 'The fundamental link between the two forms is: if b>0, b≠1, and x>0, then log_b x = y only when b^y = x' }
                 },
                 {
-                    "q": {
-                        "ar": "سؤال تفاعلي 2: بالاعتماد على قواعد وقوانين التحويل بين الصيغ الأسية واللوغاريتمية، أوجد القيمة الدقيقة للمتغير أو المعامل المجهول؟",
-                        "en": "Interactive Question 2: Relying on the rules and laws of التحويل بين الصيغ الأسية واللوغاريتمية, find the exact value of the variable or unknown coefficient?"
-                    },
-                    "options": [
-                        {
-                            "ar": "الخيار أ) القيمة الصحيحة المحسوبة بدقة وفق الخصائص الأسية واللوغاريتمية 2",
-                            "en": "Option A) The correct value computed precisely according to exponential and logarithmic properties 2"
-                        },
-                        {
-                            "ar": "الخيار ب) قيمة ناتجة عن عكس الأساس أو إشارة الأس 2",
-                            "en": "Option B) Value resulting from reversing the base or exponent sign 2"
-                        },
-                        {
-                            "ar": "الخيار ج) حل دخيل مستبعد لا يقع في مجال دالة التعريف 2",
-                            "en": "Option C) Extraneous excluded solution that does not lie in the function's domain 2"
-                        },
-                        {
-                            "ar": "الخيار د) قيمة سالبة مرفوضة للوغاريتم 2",
-                            "en": "Option D) Rejected negative value for logarithm 2"
-                        }
+                    q: { ar: 'لماذا يكون للدالة الأسية f(x)=b^x معكوس يمثل دالة؟', en: 'Why does the exponential function f(x)=b^x have an inverse that is itself a function?' },
+                    options: [
+                        { ar: 'لأنها تنجح في اختبار الخط الأفقي، أي أنها "واحد لواحد"', en: 'Because it passes the horizontal line test, i.e., it is one-to-one' },
+                        { ar: 'لأنها متناقصة دائماً على كل مجالها', en: 'Because it is always decreasing over its entire domain' },
+                        { ar: 'لأنها غير معرفة لأي قيمة من x', en: 'Because it is undefined for any value of x' },
+                        { ar: 'لأن أساسها يساوي صفراً', en: 'Because its base equals zero' }
                     ],
-                    "correct": 0,
-                    "answer": {
-                        "ar": "الحل النموذجي يعتمد على تطبيق قوانين الأساس والأسس لـ التحويل بين الصيغ الأسية واللوغاريتمية واستعمال العلاقات العكسية المتبادلة بين الدالتين بشكل صحيح.",
-                        "en": "Model solution relies on applying the base and exponent rules of التحويل بين الصيغ الأسية واللوغاريتمية and correctly using the mutual inverse relationships between the two functions."
-                    }
+                    correct: 0,
+                    answer: { ar: 'الدوال الأسية من الصورة f(x)=b^x تنجح في اختبار الخط الأفقي "واحد لواحد"، ولذلك فإن معكوسها يمثل دالة أيضاً، وهي الدالة اللوغاريتمية', en: 'Exponential functions of the form f(x)=b^x pass the one-to-one horizontal line test, so their inverse is also a function — the logarithmic function' }
                 },
                 {
-                    "q": {
-                        "ar": "سؤال تفاعلي 3: بالاعتماد على قواعد وقوانين التحويل بين الصيغ الأسية واللوغاريتمية، أوجد القيمة الدقيقة للمتغير أو المعامل المجهول؟",
-                        "en": "Interactive Question 3: Relying on the rules and laws of التحويل بين الصيغ الأسية واللوغاريتمية, find the exact value of the variable or unknown coefficient?"
-                    },
-                    "options": [
-                        {
-                            "ar": "الخيار أ) القيمة الصحيحة المحسوبة بدقة وفق الخصائص الأسية واللوغاريتمية 3",
-                            "en": "Option A) The correct value computed precisely according to exponential and logarithmic properties 3"
-                        },
-                        {
-                            "ar": "الخيار ب) قيمة ناتجة عن عكس الأساس أو إشارة الأس 3",
-                            "en": "Option B) Value resulting from reversing the base or exponent sign 3"
-                        },
-                        {
-                            "ar": "الخيار ج) حل دخيل مستبعد لا يقع في مجال دالة التعريف 3",
-                            "en": "Option C) Extraneous excluded solution that does not lie in the function's domain 3"
-                        },
-                        {
-                            "ar": "الخيار د) قيمة سالبة مرفوضة للوغاريتم 3",
-                            "en": "Option D) Rejected negative value for logarithm 3"
-                        }
+                    q: { ar: 'ما المعنى المفاهيمي لقيمة log_b x؟', en: 'What is the conceptual meaning of the value log_b x?' },
+                    options: [
+                        { ar: 'هو الأس الذي يجب رفع b إليه للحصول على x', en: 'It is the exponent to which b must be raised to obtain x' },
+                        { ar: 'هو حاصل ضرب b في x', en: 'It is the product of b and x' },
+                        { ar: 'هو ناتج قسمة x على b', en: 'It is the result of dividing x by b' },
+                        { ar: 'هو الجذر ذو الرتبة b للعدد x', en: 'It is the b-th root of x' }
                     ],
-                    "correct": 0,
-                    "answer": {
-                        "ar": "الحل النموذجي يعتمد على تطبيق قوانين الأساس والأسس لـ التحويل بين الصيغ الأسية واللوغاريتمية واستعمال العلاقات العكسية المتبادلة بين الدالتين بشكل صحيح.",
-                        "en": "Model solution relies on applying the base and exponent rules of التحويل بين الصيغ الأسية واللوغاريتمية and correctly using the mutual inverse relationships between the two functions."
-                    }
+                    correct: 0,
+                    answer: { ar: 'تذكر أن اللوغاريتم هو أس؛ فقيمة log_b x تمثل الأس الذي يجب رفع الأساس b إليه للحصول على الناتج x', en: 'Remember that a logarithm is an exponent; the value log_b x represents the exponent to which the base b must be raised to produce x' }
                 },
                 {
-                    "q": {
-                        "ar": "سؤال تفاعلي 4: بالاعتماد على قواعد وقوانين التحويل بين الصيغ الأسية واللوغاريتمية، أوجد القيمة الدقيقة للمتغير أو المعامل المجهول؟",
-                        "en": "Interactive Question 4: Relying on the rules and laws of التحويل بين الصيغ الأسية واللوغاريتمية, find the exact value of the variable or unknown coefficient?"
-                    },
-                    "options": [
-                        {
-                            "ar": "الخيار أ) القيمة الصحيحة المحسوبة بدقة وفق الخصائص الأسية واللوغاريتمية 4",
-                            "en": "Option A) The correct value computed precisely according to exponential and logarithmic properties 4"
-                        },
-                        {
-                            "ar": "الخيار ب) قيمة ناتجة عن عكس الأساس أو إشارة الأس 4",
-                            "en": "Option B) Value resulting from reversing the base or exponent sign 4"
-                        },
-                        {
-                            "ar": "الخيار ج) حل دخيل مستبعد لا يقع في مجال دالة التعريف 4",
-                            "en": "Option C) Extraneous excluded solution that does not lie in the function's domain 4"
-                        },
-                        {
-                            "ar": "الخيار د) قيمة سالبة مرفوضة للوغاريتم 4",
-                            "en": "Option D) Rejected negative value for logarithm 4"
-                        }
+                    q: { ar: 'التمثيلان البيانيان لـ f(x)=b^x و f⁻¹(x)=log_b x يمثلان انعكاساً لبعضهما حول أي خط؟', en: 'The graphs of f(x)=b^x and f⁻¹(x)=log_b x are reflections of each other across which line?' },
+                    options: [
+                        { ar: 'الخط y=x', en: 'The line y=x' },
+                        { ar: 'المحور الأفقي x', en: 'The horizontal axis x' },
+                        { ar: 'المحور الرأسي y', en: 'The vertical axis y' },
+                        { ar: 'الخط y=1', en: 'The line y=1' }
                     ],
-                    "correct": 0,
-                    "answer": {
-                        "ar": "الحل النموذجي يعتمد على تطبيق قوانين الأساس والأسس لـ التحويل بين الصيغ الأسية واللوغاريتمية واستعمال العلاقات العكسية المتبادلة بين الدالتين بشكل صحيح.",
-                        "en": "Model solution relies on applying the base and exponent rules of التحويل بين الصيغ الأسية واللوغاريتمية and correctly using the mutual inverse relationships between the two functions."
-                    }
+                    correct: 0,
+                    answer: { ar: 'بما أن الدالتين معكوستان لبعضهما، فإن تمثيليهما البيانيين يمثلان انعكاساً لبعضهما البعض حول المستقيم y=x', en: 'Since the two functions are inverses of each other, their graphs are reflections of each other across the line y=x' }
                 }
             ]
         },
         {
-            "id": "sec2",
-            "title": {
-                "ar": "🔹 الجزء الثاني: العمليات الحسابية والحلول العددية الدقيقة",
-                "en": "🔹 Part 2: Calculations and Exact Numerical Solutions"
-            },
-            "questions": [
+            id: 'sec2',
+            title: { ar: '🔹 الجزء الثاني: الخصائص الأساسية للوغاريتمات', en: '🔹 Part 2: Basic Properties of Logarithms' },
+            questions: [
                 {
-                    "q": {
-                        "ar": "سؤال تفاعلي 5: بالاعتماد على قواعد وقوانين اللوغاريتم المشترك والطبيعي، أوجد القيمة الدقيقة للمتغير أو المعامل المجهول؟",
-                        "en": "Interactive Question 5: Relying on the rules and laws of اللوغاريتم المشترك والطبيعي, find the exact value of the variable or unknown coefficient?"
-                    },
-                    "options": [
-                        {
-                            "ar": "الخيار أ) القيمة الصحيحة المحسوبة بدقة وفق الخصائص الأسية واللوغاريتمية 5",
-                            "en": "Option A) The correct value computed precisely according to exponential and logarithmic properties 5"
-                        },
-                        {
-                            "ar": "الخيار ب) قيمة ناتجة عن عكس الأساس أو إشارة الأس 5",
-                            "en": "Option B) Value resulting from reversing the base or exponent sign 5"
-                        },
-                        {
-                            "ar": "الخيار ج) حل دخيل مستبعد لا يقع في مجال دالة التعريف 5",
-                            "en": "Option C) Extraneous excluded solution that does not lie in the function's domain 5"
-                        },
-                        {
-                            "ar": "الخيار د) قيمة سالبة مرفوضة للوغاريتم 5",
-                            "en": "Option D) Rejected negative value for logarithm 5"
-                        }
+                    q: { ar: 'ما قيمة log_b 1 لأي أساس صحيح b (حيث b>0 وb≠1)؟', en: 'What is the value of log_b 1 for any valid base b (where b>0 and b≠1)?' },
+                    options: [
+                        { ar: '0', en: '0' },
+                        { ar: '1', en: '1' },
+                        { ar: 'b', en: 'b' },
+                        { ar: 'غير معرفة', en: 'Undefined' }
                     ],
-                    "correct": 0,
-                    "answer": {
-                        "ar": "الحل النموذجي يعتمد على تطبيق قوانين الأساس والأسس لـ اللوغاريتم المشترك والطبيعي واستعمال العلاقات العكسية المتبادلة بين الدالتين بشكل صحيح.",
-                        "en": "Model solution relies on applying the base and exponent rules of اللوغاريتم المشترك والطبيعي and correctly using the mutual inverse relationships between the two functions."
-                    }
+                    correct: 0,
+                    answer: { ar: 'log_b 1 = 0 دائماً لأن b^0 = 1', en: 'log_b 1 = 0 always, because b^0 = 1' }
                 },
                 {
-                    "q": {
-                        "ar": "سؤال تفاعلي 6: بالاعتماد على قواعد وقوانين اللوغاريتم المشترك والطبيعي، أوجد القيمة الدقيقة للمتغير أو المعامل المجهول؟",
-                        "en": "Interactive Question 6: Relying on the rules and laws of اللوغاريتم المشترك والطبيعي, find the exact value of the variable or unknown coefficient?"
-                    },
-                    "options": [
-                        {
-                            "ar": "الخيار أ) القيمة الصحيحة المحسوبة بدقة وفق الخصائص الأسية واللوغاريتمية 6",
-                            "en": "Option A) The correct value computed precisely according to exponential and logarithmic properties 6"
-                        },
-                        {
-                            "ar": "الخيار ب) قيمة ناتجة عن عكس الأساس أو إشارة الأس 6",
-                            "en": "Option B) Value resulting from reversing the base or exponent sign 6"
-                        },
-                        {
-                            "ar": "الخيار ج) حل دخيل مستبعد لا يقع في مجال دالة التعريف 6",
-                            "en": "Option C) Extraneous excluded solution that does not lie in the function's domain 6"
-                        },
-                        {
-                            "ar": "الخيار د) قيمة سالبة مرفوضة للوغاريتم 6",
-                            "en": "Option D) Rejected negative value for logarithm 6"
-                        }
+                    q: { ar: 'ما قيمة log_b b؟', en: 'What is the value of log_b b?' },
+                    options: [
+                        { ar: '1', en: '1' },
+                        { ar: '0', en: '0' },
+                        { ar: 'b', en: 'b' },
+                        { ar: 'b²', en: 'b²' }
                     ],
-                    "correct": 0,
-                    "answer": {
-                        "ar": "الحل النموذجي يعتمد على تطبيق قوانين الأساس والأسس لـ اللوغاريتم المشترك والطبيعي واستعمال العلاقات العكسية المتبادلة بين الدالتين بشكل صحيح.",
-                        "en": "Model solution relies on applying the base and exponent rules of اللوغاريتم المشترك والطبيعي and correctly using the mutual inverse relationships between the two functions."
-                    }
+                    correct: 0,
+                    answer: { ar: 'log_b b = 1 دائماً لأن b^1 = b', en: 'log_b b = 1 always, because b^1 = b' }
                 },
                 {
-                    "q": {
-                        "ar": "سؤال تفاعلي 7: بالاعتماد على قواعد وقوانين اللوغاريتم المشترك والطبيعي، أوجد القيمة الدقيقة للمتغير أو المعامل المجهول؟",
-                        "en": "Interactive Question 7: Relying on the rules and laws of اللوغاريتم المشترك والطبيعي, find the exact value of the variable or unknown coefficient?"
-                    },
-                    "options": [
-                        {
-                            "ar": "الخيار أ) القيمة الصحيحة المحسوبة بدقة وفق الخصائص الأسية واللوغاريتمية 7",
-                            "en": "Option A) The correct value computed precisely according to exponential and logarithmic properties 7"
-                        },
-                        {
-                            "ar": "الخيار ب) قيمة ناتجة عن عكس الأساس أو إشارة الأس 7",
-                            "en": "Option B) Value resulting from reversing the base or exponent sign 7"
-                        },
-                        {
-                            "ar": "الخيار ج) حل دخيل مستبعد لا يقع في مجال دالة التعريف 7",
-                            "en": "Option C) Extraneous excluded solution that does not lie in the function's domain 7"
-                        },
-                        {
-                            "ar": "الخيار د) قيمة سالبة مرفوضة للوغاريتم 7",
-                            "en": "Option D) Rejected negative value for logarithm 7"
-                        }
+                    q: { ar: 'ما قيمة log_b (b^x)؟', en: 'What is the value of log_b (b^x)?' },
+                    options: [
+                        { ar: 'x', en: 'x' },
+                        { ar: 'b^x', en: 'b^x' },
+                        { ar: 'bx', en: 'bx' },
+                        { ar: '1', en: '1' }
                     ],
-                    "correct": 0,
-                    "answer": {
-                        "ar": "الحل النموذجي يعتمد على تطبيق قوانين الأساس والأسس لـ اللوغاريتم المشترك والطبيعي واستعمال العلاقات العكسية المتبادلة بين الدالتين بشكل صحيح.",
-                        "en": "Model solution relies on applying the base and exponent rules of اللوغاريتم المشترك والطبيعي and correctly using the mutual inverse relationships between the two functions."
-                    }
+                    correct: 0,
+                    answer: { ar: 'من إحدى خصائص المعكوس، log_b (b^x) = x لأي عدد حقيقي x', en: 'By one of the inverse properties, log_b (b^x) = x for any real number x' }
                 },
                 {
-                    "q": {
-                        "ar": "سؤال تفاعلي 8: بالاعتماد على قواعد وقوانين اللوغاريتم المشترك والطبيعي، أوجد القيمة الدقيقة للمتغير أو المعامل المجهول؟",
-                        "en": "Interactive Question 8: Relying on the rules and laws of اللوغاريتم المشترك والطبيعي, find the exact value of the variable or unknown coefficient?"
-                    },
-                    "options": [
-                        {
-                            "ar": "الخيار أ) القيمة الصحيحة المحسوبة بدقة وفق الخصائص الأسية واللوغاريتمية 8",
-                            "en": "Option A) The correct value computed precisely according to exponential and logarithmic properties 8"
-                        },
-                        {
-                            "ar": "الخيار ب) قيمة ناتجة عن عكس الأساس أو إشارة الأس 8",
-                            "en": "Option B) Value resulting from reversing the base or exponent sign 8"
-                        },
-                        {
-                            "ar": "الخيار ج) حل دخيل مستبعد لا يقع في مجال دالة التعريف 8",
-                            "en": "Option C) Extraneous excluded solution that does not lie in the function's domain 8"
-                        },
-                        {
-                            "ar": "الخيار د) قيمة سالبة مرفوضة للوغاريتم 8",
-                            "en": "Option D) Rejected negative value for logarithm 8"
-                        }
+                    q: { ar: 'ما قيمة b^(log_b x) بشرط أن x > 0؟', en: 'What is the value of b^(log_b x), given that x > 0?' },
+                    options: [
+                        { ar: 'x', en: 'x' },
+                        { ar: 'b', en: 'b' },
+                        { ar: '1', en: '1' },
+                        { ar: 'log_b x', en: 'log_b x' }
                     ],
-                    "correct": 0,
-                    "answer": {
-                        "ar": "الحل النموذجي يعتمد على تطبيق قوانين الأساس والأسس لـ اللوغاريتم المشترك والطبيعي واستعمال العلاقات العكسية المتبادلة بين الدالتين بشكل صحيح.",
-                        "en": "Model solution relies on applying the base and exponent rules of اللوغاريتم المشترك والطبيعي and correctly using the mutual inverse relationships between the two functions."
-                    }
+                    correct: 0,
+                    answer: { ar: 'من خصائص المعكوس، b^(log_b x) = x عندما تكون x > 0', en: 'By the inverse properties, b^(log_b x) = x when x > 0' }
                 }
             ]
         },
         {
-            "id": "sec3",
-            "title": {
-                "ar": "🔹 الجزء الثالث: المهارات المتقدمة والتطبيقات والمسائل",
-                "en": "🔹 Part 3: Advanced Skills, Applications, and Problems"
-            },
-            "questions": [
+            id: 'sec3',
+            title: { ar: '🔹 الجزء الثالث: اللوغاريتمات العادية والطبيعية', en: '🔹 Part 3: Common & Natural Logarithms' },
+            questions: [
                 {
-                    "q": {
-                        "ar": "سؤال تفاعلي 9: بالاعتماد على قواعد وقوانين تحديد المجال والتقارب الرأسي، أوجد القيمة الدقيقة للمتغير أو المعامل المجهول؟",
-                        "en": "Interactive Question 9: Relying on the rules and laws of تحديد المجال والتقارب الرأسي, find the exact value of the variable or unknown coefficient?"
-                    },
-                    "options": [
-                        {
-                            "ar": "الخيار أ) القيمة الصحيحة المحسوبة بدقة وفق الخصائص الأسية واللوغاريتمية 9",
-                            "en": "Option A) The correct value computed precisely according to exponential and logarithmic properties 9"
-                        },
-                        {
-                            "ar": "الخيار ب) قيمة ناتجة عن عكس الأساس أو إشارة الأس 9",
-                            "en": "Option B) Value resulting from reversing the base or exponent sign 9"
-                        },
-                        {
-                            "ar": "الخيار ج) حل دخيل مستبعد لا يقع في مجال دالة التعريف 9",
-                            "en": "Option C) Extraneous excluded solution that does not lie in the function's domain 9"
-                        },
-                        {
-                            "ar": "الخيار د) قيمة سالبة مرفوضة للوغاريتم 9",
-                            "en": "Option D) Rejected negative value for logarithm 9"
-                        }
+                    q: { ar: 'ما اسم اللوغاريتم ذي الأساس 10؟', en: 'What is the logarithm with base 10 called?' },
+                    options: [
+                        { ar: 'اللوغاريتم العادي، ويُكتب غالباً بدون الأساس', en: 'The common logarithm, often written without the base' },
+                        { ar: 'اللوغاريتم الطبيعي', en: 'The natural logarithm' },
+                        { ar: 'اللوغاريتم الثنائي', en: 'The binary logarithm' },
+                        { ar: 'اللوغاريتم الأسي', en: 'The exponential logarithm' }
                     ],
-                    "correct": 0,
-                    "answer": {
-                        "ar": "الحل النموذجي يعتمد على تطبيق قوانين الأساس والأسس لـ تحديد المجال والتقارب الرأسي واستعمال العلاقات العكسية المتبادلة بين الدالتين بشكل صحيح.",
-                        "en": "Model solution relies on applying the base and exponent rules of تحديد المجال والتقارب الرأسي and correctly using the mutual inverse relationships between the two functions."
-                    }
+                    correct: 0,
+                    answer: { ar: 'يُسمى اللوغاريتم للأساس 10 أو log₁₀ باللوغاريتم العادي، وغالباً ما يُكتب بدون الأساس ككلمة log فقط', en: 'The logarithm with base 10, or log₁₀, is called the common logarithm, and is often written without the base as just "log"' }
                 },
                 {
-                    "q": {
-                        "ar": "سؤال تفاعلي 10: بالاعتماد على قواعد وقوانين تحديد المجال والتقارب الرأسي، أوجد القيمة الدقيقة للمتغير أو المعامل المجهول؟",
-                        "en": "Interactive Question 10: Relying on the rules and laws of تحديد المجال والتقارب الرأسي, find the exact value of the variable or unknown coefficient?"
-                    },
-                    "options": [
-                        {
-                            "ar": "الخيار أ) القيمة الصحيحة المحسوبة بدقة وفق الخصائص الأسية واللوغاريتمية 10",
-                            "en": "Option A) The correct value computed precisely according to exponential and logarithmic properties 10"
-                        },
-                        {
-                            "ar": "الخيار ب) قيمة ناتجة عن عكس الأساس أو إشارة الأس 10",
-                            "en": "Option B) Value resulting from reversing the base or exponent sign 10"
-                        },
-                        {
-                            "ar": "الخيار ج) حل دخيل مستبعد لا يقع في مجال دالة التعريف 10",
-                            "en": "Option C) Extraneous excluded solution that does not lie in the function's domain 10"
-                        },
-                        {
-                            "ar": "الخيار د) قيمة سالبة مرفوضة للوغاريتم 10",
-                            "en": "Option D) Rejected negative value for logarithm 10"
-                        }
+                    q: { ar: 'ما اسم اللوغاريتم ذي الأساس e، وما الرمز المستخدم له؟', en: 'What is the logarithm with base e called, and what symbol is used for it?' },
+                    options: [
+                        { ar: 'اللوغاريتم الطبيعي، ويُشار إليه بالرمز ln', en: 'The natural logarithm, denoted by the symbol ln' },
+                        { ar: 'اللوغاريتم العادي، ويُشار إليه بالرمز log', en: 'The common logarithm, denoted by the symbol log' },
+                        { ar: 'اللوغاريتم الثنائي', en: 'The binary logarithm' },
+                        { ar: 'لا يوجد رمز خاص له', en: 'It has no special symbol' }
                     ],
-                    "correct": 0,
-                    "answer": {
-                        "ar": "الحل النموذجي يعتمد على تطبيق قوانين الأساس والأسس لـ تحديد المجال والتقارب الرأسي واستعمال العلاقات العكسية المتبادلة بين الدالتين بشكل صحيح.",
-                        "en": "Model solution relies on applying the base and exponent rules of تحديد المجال والتقارب الرأسي and correctly using the mutual inverse relationships between the two functions."
-                    }
+                    correct: 0,
+                    answer: { ar: 'يُسمى اللوغاريتم للأساس e أو logₑ باللوغاريتم الطبيعي، ويُشار إليه بالرمز ln، ودالته هي معكوس الدالة الأسية y=e^x', en: 'The logarithm with base e, or logₑ, is called the natural logarithm and is denoted ln; its function is the inverse of the exponential function y=e^x' }
                 },
                 {
-                    "q": {
-                        "ar": "سؤال تفاعلي 11: بالاعتماد على قواعد وقوانين تحديد المجال والتقارب الرأسي، أوجد القيمة الدقيقة للمتغير أو المعامل المجهول؟",
-                        "en": "Interactive Question 11: Relying on the rules and laws of تحديد المجال والتقارب الرأسي, find the exact value of the variable or unknown coefficient?"
-                    },
-                    "options": [
-                        {
-                            "ar": "الخيار أ) القيمة الصحيحة المحسوبة بدقة وفق الخصائص الأسية واللوغاريتمية 11",
-                            "en": "Option A) The correct value computed precisely according to exponential and logarithmic properties 11"
-                        },
-                        {
-                            "ar": "الخيار ب) قيمة ناتجة عن عكس الأساس أو إشارة الأس 11",
-                            "en": "Option B) Value resulting from reversing the base or exponent sign 11"
-                        },
-                        {
-                            "ar": "الخيار ج) حل دخيل مستبعد لا يقع في مجال دالة التعريف 11",
-                            "en": "Option C) Extraneous excluded solution that does not lie in the function's domain 11"
-                        },
-                        {
-                            "ar": "الخيار د) قيمة سالبة مرفوضة للوغاريتم 11",
-                            "en": "Option D) Rejected negative value for logarithm 11"
-                        }
+                    q: { ar: 'لماذا تكون قيمة log(-5) غير معرَّفة في مجموعة الأعداد الحقيقية؟', en: 'Why is the value of log(-5) undefined within the real numbers?' },
+                    options: [
+                        { ar: 'لأن الدالة f(x)=log_b x غير معرَّفة إلا عندما تكون x > 0', en: 'Because the function f(x)=log_b x is defined only when x > 0' },
+                        { ar: 'لأن -5 عدد صحيح', en: 'Because -5 is an integer' },
+                        { ar: 'لأن اللوغاريتم لا يقبل الأعداد العشرية', en: 'Because logarithms do not accept decimal numbers' },
+                        { ar: 'لأن الأساس في هذه الحالة يجب أن يكون سالباً', en: 'Because the base in this case must be negative' }
                     ],
-                    "correct": 0,
-                    "answer": {
-                        "ar": "الحل النموذجي يعتمد على تطبيق قوانين الأساس والأسس لـ تحديد المجال والتقارب الرأسي واستعمال العلاقات العكسية المتبادلة بين الدالتين بشكل صحيح.",
-                        "en": "Model solution relies on applying the base and exponent rules of تحديد المجال والتقارب الرأسي and correctly using the mutual inverse relationships between the two functions."
-                    }
+                    correct: 0,
+                    answer: { ar: 'بما أن الدالة اللوغاريتمية لا تكون محددة إلا عندما تكون x>0، فإن log(-5) تكون غير محددة في مجموعة الأعداد الحقيقية', en: 'Since the logarithmic function is defined only when x>0, log(-5) is undefined within the set of real numbers' }
                 },
                 {
-                    "q": {
-                        "ar": "سؤال تفاعلي 12: بالاعتماد على قواعد وقوانين تحديد المجال والتقارب الرأسي، أوجد القيمة الدقيقة للمتغير أو المعامل المجهول؟",
-                        "en": "Interactive Question 12: Relying on the rules and laws of تحديد المجال والتقارب الرأسي, find the exact value of the variable or unknown coefficient?"
-                    },
-                    "options": [
-                        {
-                            "ar": "الخيار أ) القيمة الصحيحة المحسوبة بدقة وفق الخصائص الأسية واللوغاريتمية 12",
-                            "en": "Option A) The correct value computed precisely according to exponential and logarithmic properties 12"
-                        },
-                        {
-                            "ar": "الخيار ب) قيمة ناتجة عن عكس الأساس أو إشارة الأس 12",
-                            "en": "Option B) Value resulting from reversing the base or exponent sign 12"
-                        },
-                        {
-                            "ar": "الخيار ج) حل دخيل مستبعد لا يقع في مجال دالة التعريف 12",
-                            "en": "Option C) Extraneous excluded solution that does not lie in the function's domain 12"
-                        },
-                        {
-                            "ar": "الخيار د) قيمة سالبة مرفوضة للوغاريتم 12",
-                            "en": "Option D) Rejected negative value for logarithm 12"
-                        }
+                    q: { ar: 'كيف يمكن التحقق تقريبياً من معقولية أن log 26 ≈ 1.42؟', en: 'How can one approximately verify that log 26 ≈ 1.42 is reasonable?' },
+                    options: [
+                        { ar: 'بما أن 26 تقع بين 10 و100، فإن log 26 يجب أن تقع بين log 10=1 و log 100=2', en: 'Since 26 lies between 10 and 100, log 26 must lie between log 10=1 and log 100=2' },
+                        { ar: 'بضرب 26 في 10 مباشرة', en: 'By directly multiplying 26 by 10' },
+                        { ar: 'بجعلها مساوية لقيمة log 25 تماماً', en: 'By setting it exactly equal to log 25' },
+                        { ar: 'لا توجد طريقة للتحقق من هذه القيمة', en: 'There is no way to verify this value' }
                     ],
-                    "correct": 0,
-                    "answer": {
-                        "ar": "الحل النموذجي يعتمد على تطبيق قوانين الأساس والأسس لـ تحديد المجال والتقارب الرأسي واستعمال العلاقات العكسية المتبادلة بين الدالتين بشكل صحيح.",
-                        "en": "Model solution relies on applying the base and exponent rules of تحديد المجال والتقارب الرأسي and correctly using the mutual inverse relationships between the two functions."
-                    }
+                    correct: 0,
+                    answer: { ar: 'بما أن 26 تقع بين 10 و100، تقع قيمة log 26 بين log 10 (=1) و log 100 (=2)، وبالفعل 1.42 تقع بين 1 و2', en: 'Since 26 lies between 10 and 100, log 26 lies between log 10 (=1) and log 100 (=2), and indeed 1.42 lies between 1 and 2' }
                 }
             ]
         },
         {
-            "id": "sec4",
-            "title": {
-                "ar": "🔹 الجزء الرابع: النمذجة الرياضية والتمثيل البياني والمسائل العملية",
-                "en": "🔹 Part 4: Mathematical Modeling, Graphing, and Practical Problems"
-            },
-            "questions": [
+            id: 'sec4',
+            title: { ar: '🔹 الجزء الرابع: التمثيل البياني للدوال اللوغاريتمية وتحويلاتها', en: '🔹 Part 4: Graphing Logarithmic Functions & Transformations' },
+            questions: [
                 {
-                    "q": {
-                        "ar": "سؤال تفاعلي 13: بالاعتماد على قواعد وقوانين الخصائص العكسية للوغاريتم، أوجد القيمة الدقيقة للمتغير أو المعامل المجهول؟",
-                        "en": "Interactive Question 13: Relying on the rules and laws of الخصائص العكسية للوغاريتم, find the exact value of the variable or unknown coefficient?"
-                    },
-                    "options": [
-                        {
-                            "ar": "الخيار أ) القيمة الصحيحة المحسوبة بدقة وفق الخصائص الأسية واللوغاريتمية 13",
-                            "en": "Option A) The correct value computed precisely according to exponential and logarithmic properties 13"
-                        },
-                        {
-                            "ar": "الخيار ب) قيمة ناتجة عن عكس الأساس أو إشارة الأس 13",
-                            "en": "Option B) Value resulting from reversing the base or exponent sign 13"
-                        },
-                        {
-                            "ar": "الخيار ج) حل دخيل مستبعد لا يقع في مجال دالة التعريف 13",
-                            "en": "Option C) Extraneous excluded solution that does not lie in the function's domain 13"
-                        },
-                        {
-                            "ar": "الخيار د) قيمة سالبة مرفوضة للوغاريتم 13",
-                            "en": "Option D) Rejected negative value for logarithm 13"
-                        }
+                    q: { ar: 'ما المجال والمدى للدالة اللوغاريتمية القياسية f(x)=log_b x؟', en: 'What are the domain and range of the standard logarithmic function f(x)=log_b x?' },
+                    options: [
+                        { ar: 'المجال (0,∞) والمدى (∞-,∞)', en: 'Domain (0,∞) and range (-∞,∞)' },
+                        { ar: 'المجال (∞-,∞) والمدى (0,∞)', en: 'Domain (-∞,∞) and range (0,∞)' },
+                        { ar: 'كلاهما (0,∞)', en: 'Both are (0,∞)' },
+                        { ar: 'كلاهما (∞-,∞)', en: 'Both are (-∞,∞)' }
                     ],
-                    "correct": 0,
-                    "answer": {
-                        "ar": "الحل النموذجي يعتمد على تطبيق قوانين الأساس والأسس لـ الخصائص العكسية للوغاريتم واستعمال العلاقات العكسية المتبادلة بين الدالتين بشكل صحيح.",
-                        "en": "Model solution relies on applying the base and exponent rules of الخصائص العكسية للوغاريتم and correctly using the mutual inverse relationships between the two functions."
-                    }
+                    correct: 0,
+                    answer: { ar: 'مجال الدالة اللوغاريتمية القياسية هو (0,∞) لأن اللوغاريتم غير معرَّف إلا للأعداد الموجبة، بينما مداها هو جميع الأعداد الحقيقية (∞-,∞)', en: 'The domain of the standard logarithmic function is (0,∞) since logarithms are only defined for positive numbers, while its range is all real numbers (-∞,∞)' }
                 },
                 {
-                    "q": {
-                        "ar": "سؤال تفاعلي 14: بالاعتماد على قواعد وقوانين الخصائص العكسية للوغاريتم، أوجد القيمة الدقيقة للمتغير أو المعامل المجهول؟",
-                        "en": "Interactive Question 14: Relying on the rules and laws of الخصائص العكسية للوغاريتم, find the exact value of the variable or unknown coefficient?"
-                    },
-                    "options": [
-                        {
-                            "ar": "الخيار أ) القيمة الصحيحة المحسوبة بدقة وفق الخصائص الأسية واللوغاريتمية 14",
-                            "en": "Option A) The correct value computed precisely according to exponential and logarithmic properties 14"
-                        },
-                        {
-                            "ar": "الخيار ب) قيمة ناتجة عن عكس الأساس أو إشارة الأس 14",
-                            "en": "Option B) Value resulting from reversing the base or exponent sign 14"
-                        },
-                        {
-                            "ar": "الخيار ج) حل دخيل مستبعد لا يقع في مجال دالة التعريف 14",
-                            "en": "Option C) Extraneous excluded solution that does not lie in the function's domain 14"
-                        },
-                        {
-                            "ar": "الخيار د) قيمة سالبة مرفوضة للوغاريتم 14",
-                            "en": "Option D) Rejected negative value for logarithm 14"
-                        }
+                    q: { ar: 'ما خط التقارب للتمثيل البياني القياسي لأي دالة لوغاريتمية f(x)=log_b x؟', en: "What is the asymptote of the standard graph of any logarithmic function f(x)=log_b x?" },
+                    options: [
+                        { ar: 'المحور الرأسي y', en: 'The vertical axis y' },
+                        { ar: 'المحور الأفقي x', en: 'The horizontal axis x' },
+                        { ar: 'الخط x=1', en: 'The line x=1' },
+                        { ar: 'لا يوجد خط تقارب لهذه الدوال', en: 'These functions have no asymptote' }
                     ],
-                    "correct": 0,
-                    "answer": {
-                        "ar": "الحل النموذجي يعتمد على تطبيق قوانين الأساس والأسس لـ الخصائص العكسية للوغاريتم واستعمال العلاقات العكسية المتبادلة بين الدالتين بشكل صحيح.",
-                        "en": "Model solution relies on applying the base and exponent rules of الخصائص العكسية للوغاريتم and correctly using the mutual inverse relationships between the two functions."
-                    }
+                    correct: 0,
+                    answer: { ar: 'يقترب منحنى الدالة اللوغاريتمية القياسية من المحور الرأسي y دون أن يلامسه، سواء في حالة النمو أو التضاؤل اللوغاريتمي', en: 'The graph of the standard logarithmic function approaches the vertical axis y without touching it, in both the increasing and decreasing cases' }
                 },
                 {
-                    "q": {
-                        "ar": "سؤال تفاعلي 15: بالاعتماد على قواعد وقوانين الخصائص العكسية للوغاريتم، أوجد القيمة الدقيقة للمتغير أو المعامل المجهول؟",
-                        "en": "Interactive Question 15: Relying on the rules and laws of الخصائص العكسية للوغاريتم, find the exact value of the variable or unknown coefficient?"
-                    },
-                    "options": [
-                        {
-                            "ar": "الخيار أ) القيمة الصحيحة المحسوبة بدقة وفق الخصائص الأسية واللوغاريتمية 15",
-                            "en": "Option A) The correct value computed precisely according to exponential and logarithmic properties 15"
-                        },
-                        {
-                            "ar": "الخيار ب) قيمة ناتجة عن عكس الأساس أو إشارة الأس 15",
-                            "en": "Option B) Value resulting from reversing the base or exponent sign 15"
-                        },
-                        {
-                            "ar": "الخيار ج) حل دخيل مستبعد لا يقع في مجال دالة التعريف 15",
-                            "en": "Option C) Extraneous excluded solution that does not lie in the function's domain 15"
-                        },
-                        {
-                            "ar": "الخيار د) قيمة سالبة مرفوضة للوغاريتم 15",
-                            "en": "Option D) Rejected negative value for logarithm 15"
-                        }
+                    q: { ar: 'الدالة k(x)=log(x+4) بالنسبة إلى f(x)=log x تمثل أي تحويل؟', en: 'Relative to f(x)=log x, what transformation does k(x)=log(x+4) represent?' },
+                    options: [
+                        { ar: 'إزاحة أفقية إلى اليسار بمقدار 4 وحدات', en: 'A horizontal shift to the left by 4 units' },
+                        { ar: 'إزاحة رأسية إلى أعلى بمقدار 4 وحدات', en: 'A vertical shift up by 4 units' },
+                        { ar: 'انعكاس حول المحور الرأسي y', en: 'A reflection across the vertical axis y' },
+                        { ar: 'تمدد رأسي بمعامل قدره 4', en: 'A vertical stretch by a factor of 4' }
                     ],
-                    "correct": 0,
-                    "answer": {
-                        "ar": "الحل النموذجي يعتمد على تطبيق قوانين الأساس والأسس لـ الخصائص العكسية للوغاريتم واستعمال العلاقات العكسية المتبادلة بين الدالتين بشكل صحيح.",
-                        "en": "Model solution relies on applying the base and exponent rules of الخصائص العكسية للوغاريتم and correctly using the mutual inverse relationships between the two functions."
-                    }
+                    correct: 0,
+                    answer: { ar: 'الدالة k(x)=f(x+4) تعني أن تمثيل k يساوي تمثيل f مع إزاحة بمقدار 4 وحدات إلى اليسار', en: 'k(x)=f(x+4) means the graph of k equals the graph of f shifted 4 units to the left' }
                 },
                 {
-                    "q": {
-                        "ar": "سؤال تفاعلي 16: بالاعتماد على قواعد وقوانين الخصائص العكسية للوغاريتم، أوجد القيمة الدقيقة للمتغير أو المعامل المجهول؟",
-                        "en": "Interactive Question 16: Relying on the rules and laws of الخصائص العكسية للوغاريتم, find the exact value of the variable or unknown coefficient?"
-                    },
-                    "options": [
-                        {
-                            "ar": "الخيار أ) القيمة الصحيحة المحسوبة بدقة وفق الخصائص الأسية واللوغاريتمية 16",
-                            "en": "Option A) The correct value computed precisely according to exponential and logarithmic properties 16"
-                        },
-                        {
-                            "ar": "الخيار ب) قيمة ناتجة عن عكس الأساس أو إشارة الأس 16",
-                            "en": "Option B) Value resulting from reversing the base or exponent sign 16"
-                        },
-                        {
-                            "ar": "الخيار ج) حل دخيل مستبعد لا يقع في مجال دالة التعريف 16",
-                            "en": "Option C) Extraneous excluded solution that does not lie in the function's domain 16"
-                        },
-                        {
-                            "ar": "الخيار د) قيمة سالبة مرفوضة للوغاريتم 16",
-                            "en": "Option D) Rejected negative value for logarithm 16"
-                        }
+                    q: { ar: 'الدالة m(x)=-log x - 5 بالنسبة إلى f(x)=log x تمثل أي تحويل؟', en: 'Relative to f(x)=log x, what transformation does m(x)=-log x - 5 represent?' },
+                    options: [
+                        { ar: 'انعكاس حول المحور الأفقي x مع إزاحة لأسفل بمقدار 5 وحدات', en: 'A reflection across the horizontal axis x combined with a shift down by 5 units' },
+                        { ar: 'إزاحة أفقية إلى اليسار بمقدار 5 وحدات', en: 'A horizontal shift to the left by 5 units' },
+                        { ar: 'تمدد رأسي بمعامل قدره 5', en: 'A vertical stretch by a factor of 5' },
+                        { ar: 'انعكاس حول المحور الرأسي y فقط', en: 'A reflection across the vertical axis y only' }
                     ],
-                    "correct": 0,
-                    "answer": {
-                        "ar": "الحل النموذجي يعتمد على تطبيق قوانين الأساس والأسس لـ الخصائص العكسية للوغاريتم واستعمال العلاقات العكسية المتبادلة بين الدالتين بشكل صحيح.",
-                        "en": "Model solution relies on applying the base and exponent rules of الخصائص العكسية للوغاريتم and correctly using the mutual inverse relationships between the two functions."
-                    }
+                    correct: 0,
+                    answer: { ar: 'الدالة m(x)=-f(x)-5 تعني أن تمثيل m يساوي تمثيل f معكوساً حول المحور الأفقي x ومزاحاً بعد ذلك بمقدار 5 وحدات نحو الأسفل', en: 'm(x)=-f(x)-5 means the graph of m equals the graph of f reflected across the horizontal axis x and then shifted 5 units down' }
                 }
             ]
         },
         {
-            "id": "sec5",
-            "title": {
-                "ar": "🔹 الجزء الخامس: مهارات التفكير العليا والتحليل والربط المنطقي",
-                "en": "🔹 Part 5: Higher-Order Thinking, Analysis, and Logical Connections"
-            },
-            "questions": [
+            id: 'sec5',
+            title: { ar: '🔹 الجزء الخامس: التطبيقات الحياتية', en: '🔹 Part 5: Real-Life Applications' },
+            questions: [
                 {
-                    "q": {
-                        "ar": "سؤال تفاعلي 17: بالاعتماد على قواعد وقوانين التحويل بين الصيغ الأسية واللوغاريتمية، أوجد القيمة الدقيقة للمتغير أو المعامل المجهول؟",
-                        "en": "Interactive Question 17: Relying on the rules and laws of التحويل بين الصيغ الأسية واللوغاريتمية, find the exact value of the variable or unknown coefficient?"
-                    },
-                    "options": [
-                        {
-                            "ar": "الخيار أ) القيمة الصحيحة المحسوبة بدقة وفق الخصائص الأسية واللوغاريتمية 17",
-                            "en": "Option A) The correct value computed precisely according to exponential and logarithmic properties 17"
-                        },
-                        {
-                            "ar": "الخيار ب) قيمة ناتجة عن عكس الأساس أو إشارة الأس 17",
-                            "en": "Option B) Value resulting from reversing the base or exponent sign 17"
-                        },
-                        {
-                            "ar": "الخيار ج) حل دخيل مستبعد لا يقع في مجال دالة التعريف 17",
-                            "en": "Option C) Extraneous excluded solution that does not lie in the function's domain 17"
-                        },
-                        {
-                            "ar": "الخيار د) قيمة سالبة مرفوضة للوغاريتم 17",
-                            "en": "Option D) Rejected negative value for logarithm 17"
-                        }
+                    q: { ar: 'في دالة كثافة الصوت d(w)=10 log(w/w0)، ماذا يمثل الرمز w0؟', en: 'In the sound intensity function d(w)=10 log(w/w0), what does w0 represent?' },
+                    options: [
+                        { ar: 'القيمة الثابتة المرجعية لكثافة الصوت (1.0×10⁻¹² وات/م²)', en: 'The fixed reference sound intensity value (1.0×10⁻¹² watts/m²)' },
+                        { ar: 'كثافة الصوت المقاسة فعلياً في الموقف', en: 'The actually measured sound intensity in the situation' },
+                        { ar: 'وحدة الديسيبل نفسها', en: 'The decibel unit itself' },
+                        { ar: 'معدل تردد الصوت', en: "The sound's frequency rate" }
                     ],
-                    "correct": 0,
-                    "answer": {
-                        "ar": "الحل النموذجي يعتمد على تطبيق قوانين الأساس والأسس لـ التحويل بين الصيغ الأسية واللوغاريتمية واستعمال العلاقات العكسية المتبادلة بين الدالتين بشكل صحيح.",
-                        "en": "Model solution relies on applying the base and exponent rules of التحويل بين الصيغ الأسية واللوغاريتمية and correctly using the mutual inverse relationships between the two functions."
-                    }
+                    correct: 0,
+                    answer: { ar: 'w0 هي القيمة الثابتة المرجعية لكثافة الصوت وتساوي 1.0×10⁻¹² وات في المتر المربع، بينما w تمثل كثافة الصوت الفعلية المراد قياس مستواها', en: 'w0 is the fixed reference sound intensity value, equal to 1.0×10⁻¹² watts per square meter, while w represents the actual sound intensity being measured' }
                 },
                 {
-                    "q": {
-                        "ar": "سؤال تفاعلي 18: بالاعتماد على قواعد وقوانين التحويل بين الصيغ الأسية واللوغاريتمية، أوجد القيمة الدقيقة للمتغير أو المعامل المجهول؟",
-                        "en": "Interactive Question 18: Relying on the rules and laws of التحويل بين الصيغ الأسية واللوغاريتمية, find the exact value of the variable or unknown coefficient?"
-                    },
-                    "options": [
-                        {
-                            "ar": "الخيار أ) القيمة الصحيحة المحسوبة بدقة وفق الخصائص الأسية واللوغاريتمية 18",
-                            "en": "Option A) The correct value computed precisely according to exponential and logarithmic properties 18"
-                        },
-                        {
-                            "ar": "الخيار ب) قيمة ناتجة عن عكس الأساس أو إشارة الأس 18",
-                            "en": "Option B) Value resulting from reversing the base or exponent sign 18"
-                        },
-                        {
-                            "ar": "الخيار ج) حل دخيل مستبعد لا يقع في مجال دالة التعريف 18",
-                            "en": "Option C) Extraneous excluded solution that does not lie in the function's domain 18"
-                        },
-                        {
-                            "ar": "الخيار د) قيمة سالبة مرفوضة للوغاريتم 18",
-                            "en": "Option D) Rejected negative value for logarithm 18"
-                        }
+                    q: { ar: 'إذا زادت كثافة الصوت w عشرة أضعاف، فبكم يتغير مستوى الديسيبل d(w) تقريباً وفق الصيغة اللوغاريتمية؟', en: 'If the sound intensity w increases tenfold, by approximately how much does the decibel level d(w) change according to the logarithmic formula?' },
+                    options: [
+                        { ar: 'يزيد بمقدار 10 ديسيبل', en: 'It increases by 10 decibels' },
+                        { ar: 'يتضاعف تماماً (يصبح ضعف قيمته)', en: 'It exactly doubles' },
+                        { ar: 'يبقى ثابتاً دون تغيير', en: 'It stays constant, unchanged' },
+                        { ar: 'ينخفض بمقدار 10 ديسيبل', en: 'It decreases by 10 decibels' }
                     ],
-                    "correct": 0,
-                    "answer": {
-                        "ar": "الحل النموذجي يعتمد على تطبيق قوانين الأساس والأسس لـ التحويل بين الصيغ الأسية واللوغاريتمية واستعمال العلاقات العكسية المتبادلة بين الدالتين بشكل صحيح.",
-                        "en": "Model solution relies on applying the base and exponent rules of التحويل بين الصيغ الأسية واللوغاريتمية and correctly using the mutual inverse relationships between the two functions."
-                    }
+                    correct: 0,
+                    answer: { ar: 'بما أن d(w)=10 log(w/w0)، فإن ضرب w في 10 يضيف الحد 10 log(10)=10 إلى قيمة d(w)، أي أن مستوى الديسيبل يزيد بمقدار 10 تقريباً', en: 'Since d(w)=10 log(w/w0), multiplying w by 10 adds the term 10 log(10)=10 to d(w), meaning the decibel level increases by about 10' }
                 },
                 {
-                    "q": {
-                        "ar": "سؤال تفاعلي 19: بالاعتماد على قواعد وقوانين التحويل بين الصيغ الأسية واللوغاريتمية، أوجد القيمة الدقيقة للمتغير أو المعامل المجهول؟",
-                        "en": "Interactive Question 19: Relying on the rules and laws of التحويل بين الصيغ الأسية واللوغاريتمية, find the exact value of the variable or unknown coefficient?"
-                    },
-                    "options": [
-                        {
-                            "ar": "الخيار أ) القيمة الصحيحة المحسوبة بدقة وفق الخصائص الأسية واللوغاريتمية 19",
-                            "en": "Option A) The correct value computed precisely according to exponential and logarithmic properties 19"
-                        },
-                        {
-                            "ar": "الخيار ب) قيمة ناتجة عن عكس الأساس أو إشارة الأس 19",
-                            "en": "Option B) Value resulting from reversing the base or exponent sign 19"
-                        },
-                        {
-                            "ar": "الخيار ج) حل دخيل مستبعد لا يقع في مجال دالة التعريف 19",
-                            "en": "Option C) Extraneous excluded solution that does not lie in the function's domain 19"
-                        },
-                        {
-                            "ar": "الخيار د) قيمة سالبة مرفوضة للوغاريتم 19",
-                            "en": "Option D) Rejected negative value for logarithm 19"
-                        }
+                    q: { ar: 'في دالة عدد الأجهزة المصابة بفيروس حاسوبي مثل c(d)=6.8+20.1 log d، ماذا يمثل الرمز d؟', en: 'In a computer virus infection model such as c(d)=6.8+20.1 log d, what does d represent?' },
+                    options: [
+                        { ar: 'عدد الأيام التي مرت منذ إصابة الجهاز الأول', en: 'The number of days since the first device was infected' },
+                        { ar: 'عدد الأجهزة المصابة الكلي', en: 'The total number of infected devices' },
+                        { ar: 'معدل انتشار الفيروس نفسه', en: "The virus's own spread rate" },
+                        { ar: 'سعة التخزين المصابة بالفيروس', en: 'The infected storage capacity' }
                     ],
-                    "correct": 0,
-                    "answer": {
-                        "ar": "الحل النموذجي يعتمد على تطبيق قوانين الأساس والأسس لـ التحويل بين الصيغ الأسية واللوغاريتمية واستعمال العلاقات العكسية المتبادلة بين الدالتين بشكل صحيح.",
-                        "en": "Model solution relies on applying the base and exponent rules of التحويل بين الصيغ الأسية واللوغاريتمية and correctly using the mutual inverse relationships between the two functions."
-                    }
+                    correct: 0,
+                    answer: { ar: 'الرمز d يمثل عدد الأيام التي مرت منذ تعرض الجهاز الأول للإصابة، وتُستخدم الدالة اللوغاريتمية لنمذجة عدد الأجهزة المصابة c بمرور هذه الأيام', en: "d represents the number of days that have passed since the first device was infected, and the logarithmic function models the number of infected devices c over those days" }
                 },
                 {
-                    "q": {
-                        "ar": "سؤال تفاعلي 20: بالاعتماد على قواعد وقوانين التحويل بين الصيغ الأسية واللوغاريتمية، أوجد القيمة الدقيقة للمتغير أو المعامل المجهول؟",
-                        "en": "Interactive Question 20: Relying on the rules and laws of التحويل بين الصيغ الأسية واللوغاريتمية, find the exact value of the variable or unknown coefficient?"
-                    },
-                    "options": [
-                        {
-                            "ar": "الخيار أ) القيمة الصحيحة المحسوبة بدقة وفق الخصائص الأسية واللوغاريتمية 20",
-                            "en": "Option A) The correct value computed precisely according to exponential and logarithmic properties 20"
-                        },
-                        {
-                            "ar": "الخيار ب) قيمة ناتجة عن عكس الأساس أو إشارة الأس 20",
-                            "en": "Option B) Value resulting from reversing the base or exponent sign 20"
-                        },
-                        {
-                            "ar": "الخيار ج) حل دخيل مستبعد لا يقع في مجال دالة التعريف 20",
-                            "en": "Option C) Extraneous excluded solution that does not lie in the function's domain 20"
-                        },
-                        {
-                            "ar": "الخيار د) قيمة سالبة مرفوضة للوغاريتم 20",
-                            "en": "Option D) Rejected negative value for logarithm 20"
-                        }
+                    q: { ar: 'في مسألة تحديد معدل النمو السنوي لاستثمار باستخدام r=(1/t) ln(P/P0)، ماذا يمثل الرمز P0؟', en: 'In finding the annual growth rate of an investment using r=(1/t) ln(P/P0), what does P0 represent?' },
+                    options: [
+                        { ar: 'قيمة الاستثمار الأصلية عند البداية', en: 'The original investment value at the start' },
+                        { ar: 'القيمة الحالية للاستثمار', en: 'The current value of the investment' },
+                        { ar: 'معدل النمو السنوي نفسه', en: 'The annual growth rate itself' },
+                        { ar: 'الزمن بالسنوات', en: 'The time in years' }
                     ],
-                    "correct": 0,
-                    "answer": {
-                        "ar": "الحل النموذجي يعتمد على تطبيق قوانين الأساس والأسس لـ التحويل بين الصيغ الأسية واللوغاريتمية واستعمال العلاقات العكسية المتبادلة بين الدالتين بشكل صحيح.",
-                        "en": "Model solution relies on applying the base and exponent rules of التحويل بين الصيغ الأسية واللوغاريتمية and correctly using the mutual inverse relationships between the two functions."
-                    }
+                    correct: 0,
+                    answer: { ar: 'P0 تمثل القيمة الأصلية للاستثمار عند بدايته، بينما P تمثل القيمة الحالية وt يمثل الزمن بالسنوات، وr هو معدل النمو السنوي الناتج', en: 'P0 represents the original investment value at the start, while P is the current value, t is the time in years, and r is the resulting annual growth rate' }
                 }
             ]
         }
@@ -818,6 +444,8 @@ function prepareShuffledExam() {
             globalIdx++;
         });
     });
+    
+    console.log('✅ تم خلط الأسئلة والخيارات بنجاح');
 }
 
 function reshuffleExam() {
@@ -854,8 +482,8 @@ function setLanguage(lang) {
 function renderExam() {
     const container = document.getElementById('exam-content');
     const labels = {
-        ar: { option: ['أ', 'ب', 'ج', 'د'], answer: '✅ الإجابة الصحيحة:' },
-        en: { option: ['A', 'B', 'C', 'D'], answer: '✅ Correct Answer:' }
+        ar: { option: ['أ', 'ب', 'ج', 'د'], answer: '✅ الإجابة:' },
+        en: { option: ['A', 'B', 'C', 'D'], answer: '✅ Answer:' }
     };
     const lbl = labels[currentLang];
     const isRTL = currentLang === 'ar';
@@ -937,17 +565,15 @@ function gradeExam() {
                 correctCount++;
                 li.classList.add('correct');
                 li.classList.remove('incorrect');
-            } else {
-                li.classList.add('incorrect');
-                li.classList.remove('correct');
-            }
-
-            if (isCorrect) {
+                
                 if (i < 4) sec1++;
                 else if (i < 8) sec2++;
                 else if (i < 12) sec3++;
                 else if (i < 16) sec4++;
                 else sec5++;
+            } else {
+                li.classList.add('incorrect');
+                li.classList.remove('correct');
             }
         }
     }
@@ -955,7 +581,7 @@ function gradeExam() {
     const score = (correctCount / 20) * 100;
     const successRate = Math.round(score);
     
-    document.getElementById('res-total').textContent = `${successRate} / 100`;
+    document.getElementById('res-total').textContent = `${Math.round(score)} / 100`;
     document.getElementById('res-name').textContent = document.getElementById('studentName').value || (currentLang === 'ar' ? 'طالب' : 'Student');
     document.getElementById('res-date').textContent = new Date().toLocaleDateString(currentLang === 'ar' ? 'ar-AE' : 'en-US');
     
@@ -1000,28 +626,16 @@ function sendResultsToEmail() {
     const badge = document.getElementById('success-badge').textContent;
 
     const sectionNames = {
-        ar: [
-            "الجزء الأول: المفاهيم والقواعد الأساسية والتعريفات",
-            "الجزء الثاني: العمليات الحسابية والحلول العددية الدقيقة",
-            "الجزء الثالث: المهارات المتقدمة والتطبيقات والمسائل",
-            "الجزء الرابع: النمذجة الرياضية والتمثيل البياني والمسائل العملية",
-            "الجزء الخامس: مهارات التفكير العليا والتحليل والربط المنطقي"
-        ],
-        en: [
-            "Part 1: Basic Concepts, Rules, and Definitions",
-            "Part 2: Calculations and Exact Numerical Solutions",
-            "Part 3: Advanced Skills, Applications, and Problems",
-            "Part 4: Mathematical Modeling, Graphing, and Practical Problems",
-            "Part 5: Higher-Order Thinking, Analysis, and Logical Connections"
-        ]
+        ar: ['العلاقة بين اللوغاريتمات والأسس', 'الخصائص الأساسية للوغاريتمات', 'اللوغاريتمات العادية والطبيعية', 'التمثيل البياني للدوال اللوغاريتمية وتحويلاتها', 'التطبيقات الحياتية'],
+        en: ['The Log-Exponential Relationship', 'Basic Properties of Logarithms', 'Common & Natural Logarithms', 'Graphing Logarithmic Functions & Transformations', 'Real-Life Applications']
     };
     const currentSectionNames = sectionNames[currentLang];
 
     let answersHTML = `
-        <div style="font-family: 'Segoe UI', Tahoma, Arial, sans-serif; direction: ${currentLang === 'ar' ? 'rtl' : 'ltr'}; text-align: ${currentLang === 'ar' ? 'right' : 'left'};">
+        <div style="font-family: 'Segoe UI', Tahoma, Arial, sans-serif; direction: ${currentLang === 'ar' ? 'rtl' : 'ltr'};">
             <div style="background: linear-gradient(135deg, #0d9488, #0891b2); color: white; padding: 20px; border-radius: 10px 10px 0 0; text-align: center;">
-                <h2 style="margin: 0; font-size: 22px;">⚡ ${currentLang === 'ar' ? 'نتيجة امتحان الرياضيات والتحليل التفاعلي' : 'Math Interactive Exam Result'}</h2>
-                <p style="margin: 5px 0 0 0; opacity: 0.9;">${currentLang === 'ar' ? 'رياضيات الصف الحادي عشر متقدم | الفصل الدراسي الأول' : 'Grade 11 Advanced Math | Term 1'}</p>
+                <h2 style="margin: 0; font-size: 22px;">🧮 ${currentLang === 'ar' ? 'نتيجة امتحان الدوال اللوغاريتمية' : 'Logarithmic Functions Exam Result'}</h2>
+                <p style="margin: 5px 0 0 0; opacity: 0.9;">${currentLang === 'ar' ? 'Logarithmic Functions' : 'Logarithmic Functions'}</p>
                 <p style="margin: 5px 0 0 0; font-size: 12px; opacity: 0.8;">🔀 ${currentLang === 'ar' ? 'تم خلط الأسئلة تلقائياً' : 'Questions were randomly shuffled'}</p>
             </div>
             
@@ -1054,16 +668,16 @@ function sendResultsToEmail() {
             </div>
 
             <h3 style="background: #f3f4f6; padding: 12px; margin: 0; color: #1f2937; border-bottom: 2px solid #d1d5db;">
-                ${currentLang === 'ar' ? '📝 تفاصيل الإجابات' : '📝 Answer Details'}
+                📝 ${currentLang === 'ar' ? 'تفاصيل الإجابات' : 'Answer Details'}
             </h3>
             <table style="width: 100%; border-collapse: collapse; font-size: 13px;">
                 <thead>
                     <tr style="background: #0d9488; color: white;">
-                        <th style="padding: 10px; border: 1px solid #0b7d73; width: 8%;">#</th>
-                        <th style="padding: 10px; border: 1px solid #0b7d73; width: 32%;">${currentLang === 'ar' ? 'القسم' : 'Section'}</th>
-                        <th style="padding: 10px; border: 1px solid #0b7d73; width: 15%;">${currentLang === 'ar' ? 'الإجابة' : 'Answer'}</th>
-                        <th style="padding: 10px; border: 1px solid #0b7d73; width: 15%;">${currentLang === 'ar' ? 'الصحيحة' : 'Correct'}</th>
-                        <th style="padding: 10px; border: 1px solid #0b7d73; width: 15%;">${currentLang === 'ar' ? 'النتيجة' : 'Status'}</th>
+                        <th style="padding: 10px; border: 1px solid #0f766e; width: 8%;">#</th>
+                        <th style="padding: 10px; border: 1px solid #0f766e; width: 32%;">${currentLang === 'ar' ? 'القسم' : 'Section'}</th>
+                        <th style="padding: 10px; border: 1px solid #0f766e; width: 15%;">${currentLang === 'ar' ? 'الإجابة' : 'Answer'}</th>
+                        <th style="padding: 10px; border: 1px solid #0f766e; width: 15%;">${currentLang === 'ar' ? 'الصحيحة' : 'Correct'}</th>
+                        <th style="padding: 10px; border: 1px solid #0f766e; width: 15%;">${currentLang === 'ar' ? 'النتيجة' : 'Status'}</th>
                     </tr>
                 </thead>
                 <tbody>
@@ -1111,10 +725,10 @@ function sendResultsToEmail() {
             </h3>
             <table style="width: 100%; border-collapse: collapse; font-size: 13px;">
                 <thead>
-                    <tr style="background: #7c3aed; color: white;">
-                        <th style="padding: 10px; border: 1px solid #6d28d9;">${currentLang === 'ar' ? 'القسم' : 'Section'}</th>
-                        <th style="padding: 10px; border: 1px solid #6d28d9; width: 20%;">${currentLang === 'ar' ? 'النتيجة' : 'Score'}</th>
-                        <th style="padding: 10px; border: 1px solid #6d28d9; width: 20%;">${currentLang === 'ar' ? 'النسبة' : 'Percentage'}</th>
+                    <tr style="background: #0891b2; color: white;">
+                        <th style="padding: 10px; border: 1px solid #0e7490;">${currentLang === 'ar' ? 'القسم' : 'Section'}</th>
+                        <th style="padding: 10px; border: 1px solid #0e7490; width: 20%;">${currentLang === 'ar' ? 'النتيجة' : 'Score'}</th>
+                        <th style="padding: 10px; border: 1px solid #0e7490; width: 20%;">${currentLang === 'ar' ? 'النسبة' : 'Percentage'}</th>
                     </tr>
                 </thead>
                 <tbody>
